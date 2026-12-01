@@ -12,6 +12,8 @@
   --accent: #E09F1F;
   --highlight: #F4D06F;
   --white: #FFFFFF;
+  --heading-font: Arial, Helvetica, sans-serif;
+  --body-font: Arial, Helvetica, sans-serif;
 }
 
 * {
@@ -21,7 +23,7 @@
 }
 
 body {
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--body-font);
   background-color: var(--white);
   color: var(--primary);
   max-width: 1100px;
@@ -30,6 +32,7 @@ body {
 }
 
 h1, h2, h3 {
+  font-family: var(--heading-font);
   color: var(--primary);
 }
 
@@ -50,7 +53,6 @@ header {
 
 header img {
   width: 110px;
-  height: auto;
   background-color: var(--white);
   border-radius: 50%;
   padding: 5px;
@@ -84,7 +86,6 @@ header nav a:hover {
 
 .hero > img {
   width: 100%;
-  height: auto;
   display: block;
 }
 
@@ -109,15 +110,15 @@ header nav a:hover {
   padding: 1rem;
   border-radius: 8px;
   border-left: 6px solid var(--accent);
-  display: flex;
-  gap: 1rem;
-  align-items: center;
+  display: block;
+  overflow: hidden;
 }
 
 .hero article img {
+  float: right;
   width: 150px;
-  height: auto;
   border-radius: 8px;
+  margin: 0 0 0.5rem 1rem;
 }
 
 /* ========== ABOUT PAGE - HISTORY & ADVENTURES ========== */
@@ -127,10 +128,10 @@ header nav a:hover {
 
 .history h2, .adventures h2 {
   text-align: center;
-  color: var(--primary);
   margin-bottom: 1rem;
   border-bottom: 3px solid var(--accent);
   padding-bottom: 0.5rem;
+  grid-column: 1 / -1;
 }
 
 .history {
@@ -138,10 +139,6 @@ header nav a:hover {
   grid-template-columns: 1fr 200px 1fr;
   gap: 1rem;
   align-items: center;
-}
-
-.history h2 {
-  grid-column: 1 / -1;
 }
 
 .history img {
@@ -156,10 +153,6 @@ header nav a:hover {
   gap: 1rem;
 }
 
-.adventures h2 {
-  grid-column: 1 / -1;
-}
-
 .adventures figure {
   text-align: center;
 }
@@ -171,7 +164,6 @@ header nav a:hover {
 }
 
 .adventures figcaption {
-  color: var(--primary);
   font-weight: bold;
   margin-top: 0.5rem;
 }
@@ -216,7 +208,6 @@ header nav a:hover {
 
 .newsletter label {
   font-weight: bold;
-  color: var(--primary);
 }
 
 .newsletter input {
@@ -243,7 +234,6 @@ header nav a:hover {
 
 .newsletter button:hover, .cta-button:hover {
   background-color: var(--highlight);
-  color: var(--primary);
 }
 
 .purpose-grid {
@@ -272,14 +262,12 @@ header nav a:hover {
 
 .purpose-grid figcaption {
   margin-top: 0.8rem;
-  color: var(--primary);
 }
 
 /* ========== TRIPS PAGE ========== */
 .page-title {
   text-align: center;
   margin: 1.5rem 0;
-  color: var(--primary);
 }
 
 .trips-cta {
@@ -352,7 +340,7 @@ th, td {
   text-align: left;
 }
 
-thead, th {
+th {
   background-color: var(--primary);
   color: var(--white);
 }
@@ -371,7 +359,6 @@ tbody tr:nth-child(even) td {
 }
 
 .contact-info h2 {
-  color: var(--primary);
   border-bottom: 3px solid var(--accent);
   padding-bottom: 0.5rem;
   margin-bottom: 1rem;
@@ -397,7 +384,6 @@ tbody tr:nth-child(even) td {
 .employees figcaption {
   margin-top: 0.5rem;
   font-weight: bold;
-  color: var(--primary);
 }
 
 .map-form {
@@ -433,7 +419,6 @@ tbody tr:nth-child(even) td {
 
 .contact-form label {
   font-weight: bold;
-  color: var(--primary);
 }
 
 .contact-form input[type="text"],
@@ -458,7 +443,6 @@ tbody tr:nth-child(even) td {
 
 .contact-form .radio-group legend {
   font-weight: bold;
-  color: var(--primary);
   padding: 0 0.4rem;
 }
 
