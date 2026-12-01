@@ -9,6 +9,7 @@
 
 :root {
   --primary: #4B286D;
+  --primary-overlay: rgba(75, 40, 109, 0.88);
   --accent: #E09F1F;
   --highlight: #F4D06F;
   --white: #FFFFFF;
@@ -96,7 +97,7 @@ header nav a:hover {
   right: 0;
   text-align: center;
   color: var(--white);
-  background-color: rgba(75, 40, 109, 0.88);
+  background-color: var(--primary-overlay);
   padding: 1rem;
 }
 
