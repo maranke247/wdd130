@@ -53,6 +53,7 @@ h1 {
 main {
   grid-column: 2 / 3;
   margin: 1rem;
+  max-width: 840px;
 }
 
 main img {
